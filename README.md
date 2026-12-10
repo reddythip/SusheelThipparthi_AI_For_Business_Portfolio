@@ -1,5 +1,19 @@
 # Applied AI Solutions for Business and Technology<br>
-**Susheel Kumar Reddy Thipparthi**<br>
+### Susheel Kumar Reddy Thipparthi<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-NLTK-2E7D32?style=for-the-badge) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)<br>
+
+> A hands-on portfolio of seven machine learning projects, from classical models to deep learning and natural language processing. Each project walks the full workflow: data preparation, modeling, evaluation and clear written explanation of the results.<br>
+
+---
+
+## Highlights<br>
+* **7 projects** covering classification, SVMs, decision trees, dimensionality reduction, neural networks and NLP<br>
+* **Capstone: SMS spam classifier** built with NLTK, Bag-of-Words and a Keras neural network, reaching **98.0% test accuracy**, **99.2% spam precision** and **85.9% spam recall** on 1,115 held-out messages<br>
+* **End-to-end practice:** preprocessing, model building, hyperparameter tuning, evaluation (confusion matrix, precision/recall/F1) and visualization<br>
+* **Every notebook is runnable** in Google Colab and linked below<br>
+
+---
 
 ## Reflection<br>
 
@@ -7,13 +21,21 @@
 Across the modules I worked through the full machine learning workflow, from framing a problem and preparing data to training, evaluating and explaining a model. I learned how classification metrics such as precision, recall and the confusion matrix tell a more honest story than accuracy alone. I saw how SVMs and decision trees draw different kinds of decision boundaries, how PCA reduces dimensions while keeping most of the variance, how neural networks are built and tuned with Keras, and how NLP turns raw text into numbers a model can learn from.<br>
 
 **Skills I developed:**<br>
-Data preprocessing (cleaning, scaling, text tokenization, stopword removal, train/test splits), feature representation (Bag-of-Words), model building and hyperparameter tuning, regularization and early stopping, training monitoring with TensorBoard, model evaluation, and visualization with Matplotlib and Graphviz. I also practiced writing clear explanations of results.<br>
+* Data preprocessing: cleaning, scaling, text tokenization, stopword removal, train/test splits<br>
+* Feature representation: Bag-of-Words, PCA for dimensionality reduction<br>
+* Modeling: logistic and SVM classifiers, decision trees, Keras neural networks<br>
+* Model tuning: hyperparameters, regularization, early stopping, TensorBoard monitoring<br>
+* Evaluation and communication: confusion matrices, classification reports, Matplotlib and Graphviz visuals, clear written explanations<br>
 
 **How these projects prepare me for real-world ML tasks:**<br>
 Each project follows the same loop used in industry: understand the data, prepare it, train a baseline, evaluate it with the right metrics, and improve it. The final SMS spam project put this together end to end and reached about 98% test accuracy, and it also showed me real trade-offs such as missed spam messages and mild overfitting. These habits carry over to business problems like fraud detection, customer support routing and forecasting.<br>
 
+---
+
 ## AI Statement<br>
 I used generative AI (Claude, by Anthropic) as a coding and study assistant for these projects. It helped me write and run the notebook code in Google Colab, draft the written explanations, and check the results against the assignment instructions. I reviewed the outputs, ran the code myself in Colab, and made sure I understood the concepts and results before submitting.<br>
+
+---
 
 ## Projects completed in this course:<br>
 * Project 1 Chapter 1: Machine Learning Review<br>
@@ -23,6 +45,17 @@ I used generative AI (Claude, by Anthropic) as a coding and study assistant for 
 * Project 5 Chapter 8: Dimensionality Reduction<br>
 * Project 6 Chapter 10: Artificial Neural Networks<br>
 * Project 7 Chapter 16: Natural Language Processing<br>
+
+### What each project demonstrates<br>
+* **Machine Learning Review:** core ML concepts, the types of learning and the end-to-end project workflow<br>
+* **Classification:** training binary and multiclass classifiers and judging them with confusion matrices, precision and recall<br>
+* **Support Vector Machines:** linear and kernel SVMs, margins and the effect of regularization<br>
+* **Decision Trees:** training, visualizing and regularizing trees, and comparing Gini impurity with entropy<br>
+* **Dimensionality Reduction:** PCA and related techniques to compress features while keeping the signal<br>
+* **Artificial Neural Networks:** building Keras Sequential models, tuning them, and monitoring training with early stopping and TensorBoard<br>
+* **Natural Language Processing:** an SMS spam detector with text preprocessing, Bag-of-Words, a neural network, evaluation, a Graphviz pipeline diagram and an interactive ham/spam interface<br>
+
+---
 
 ## Link to the Project Notebooks:<br>
 * [**Google Drive folder: AI_For_Business (all project notebooks)**](https://drive.google.com/drive/folders/1RX3vPBcTPVRZoZfohD__nN_9dPzj_Kgr?usp=sharing)<br>
