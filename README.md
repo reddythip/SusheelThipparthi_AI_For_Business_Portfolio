@@ -25,5 +25,10 @@ I used generative AI (Claude, by Anthropic) as a coding and study assistant for 
 * Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-* [Project 6 Chapter 10: Artificial Neural Networks (Colab)](https://colab.research.google.com/drive/1mFdq8FvcaCCtUsDQ1-gU1MIE-n82stdv)<br>
-* [Project 7 Chapter 16: Natural Language Processing - SMS Spam (Colab)](https://colab.research.google.com/drive/14Emp10COPNTqYqsui1ZzBPl3jwDmlw-Z)<br>
+* [**Google Drive folder: AI_For_Business (all project notebooks)**](https://drive.google.com/drive/folders/1RX3vPBcTPVRZoZfohD__nN_9dPzj_Kgr?usp=sharing)<br>
+* [Project 2 Chapter 3: Classification](https://colab.research.google.com/drive/1joo4kW8jLRJR8dCFSq31fKnoRkLRmNR0)<br>
+* [Project 3 Chapter 5: Support Vector Machines](https://colab.research.google.com/drive/1Bf9kSJI9LTMMmCIr4PsGGVf76PVwaFJi)<br>
+* [Project 4 Chapter 6: Decision Trees](https://colab.research.google.com/drive/1FFyerHtYqpmXzvxhpNodgu7Y8HaYEeoA)<br>
+* [Project 5 Chapter 8: Dimensionality Reduction](https://colab.research.google.com/drive/1C0Qdjkiyt_kQ6kQjC4Qh7CtHIBGl8P4S)<br>
+* [Project 6 Chapter 10: Artificial Neural Networks](https://colab.research.google.com/drive/1mFdq8FvcaCCtUsDQ1-gU1MIE-n82stdv)<br>
+* [Project 7 Chapter 16: Natural Language Processing (SMS Spam)](https://colab.research.google.com/drive/14Emp10COPNTqYqsui1ZzBPl3jwDmlw-Z)<br>
